@@ -1,0 +1,11 @@
+s = prompt("Input a number", "0");
+x = parseInt(s);
+sec = s % 60;
+m = (s - sec) / 60;
+min = m % 60;
+h = (m - min) / 60;
+hours = h % 24;
+d = (h - hours) / 24;
+days = d % 7;
+w = (d - days) / 7;
+document.write(w + " weeks " + days + " days " + hours + " hours " + min + " minutes " + sec + " seconds");

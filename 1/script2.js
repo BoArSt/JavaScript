@@ -1,0 +1,10 @@
+a = prompt("Input an angle (radians)", "0");
+degree = a * (180 / Math.PI);
+d = Math.floor(degree);
+minute = (degree - d) * 60;
+m = Math.floor(minute);
+m = m % 60;
+second = (minute - m) * 60;
+s = Math.floor(second);
+s = s % 60;
+document.write(d + " degrees; " + m + " minutes; " + s + " seconds.");

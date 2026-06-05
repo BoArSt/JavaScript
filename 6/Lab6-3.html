@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Lab6</title>
+    <style>
+        body {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          height: 100vh;
+          margin: 0;
+        }
+        #Form {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          padding: 20px;
+          border: 1px solid #ccc;
+          border-radius: 8px;
+        }
+        #Form label {
+          margin-bottom: 15px;
+          font-family: Arial, sans-serif;
+          font-size: 16px;
+        }
+        .error {
+          border: 2px solid red;
+        }
+        input {
+          padding: 8px;
+          width: 250px;
+          font-size: 14px;
+        }
+        button {
+          padding: 10px 20px;
+          font-size: 16px;
+          cursor: pointer;
+          border: none;
+          background-color: #4CAF50;
+          color: white;
+          border-radius: 4px;
+        }
+      </style>
+</head>
+<body>
+    <form id="Form">
+        <label>Name: <input type="text" id="name"></label><br>
+        <label>Phone: <input type="text" id="phone"></label><br>
+        <label>Email: <input type="email" id="email"></label><br>
+        <button type="submit">Submit</button>
+    </form>
+
+    <script type="text/javascript" src="script3.js"></script>
+</body>
+</html>

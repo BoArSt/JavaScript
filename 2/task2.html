@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <head>
+<title>Lab 2</title>
+
+    </head>
+    <body>
+    <script>
+        a = prompt("Input number","0");
+        x = parseInt(a);
+        ld = a % 10;
+        ltd = a % 100;
+            if(ltd>=11 && ltd<=19){
+                document.write(x + " Рублей");
+            }else if(ld == 1){
+                document.write(x + " Рубль");
+            }else if(ld>=2 && ld <= 4){
+                document.write(x + " Рубля");
+            }else document.write(x + " Рублей");
+    </script>
+    </body>
+</html>
